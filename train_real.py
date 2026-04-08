@@ -4,7 +4,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 def train():
-    env = RealMapEnv("my_map.pgm")
+    env = RealMapEnv("orora_map.pgm")
     agent = QAgent()
 
     rewards = []
